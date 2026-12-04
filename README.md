@@ -18,6 +18,8 @@ Pipeline diagram (one row per fetched instruction, x = flushed in that cycle)
 
 ## Architecture
 
+![Datapath: PC, register file, IF, ID, EX, MEM and WB stages, shared main memory, assembler, forwarding and the flush path of taken jumps](docs/architecture.drawio.svg)
+
 - 2048-word main memory, 32 bits per word, word addressable
 - Addresses 0 to 1023 hold the instructions, addresses 1024 to 2047 hold the data
 - 31 general-purpose registers `R1` to `R31`, a zero register `R0` and a program counter `PC`
