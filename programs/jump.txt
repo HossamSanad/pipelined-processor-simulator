@@ -1,0 +1,7 @@
+# Forward jump. The two instructions after JMP are fetched and flushed.
+# Expected: R1=1 R2=0 R3=0 R4=4
+MOVI R1 1        # 0
+JMP 4            # 1
+MOVI R2 2        # 2: flushed
+MOVI R3 3        # 3: flushed
+MOVI R4 4        # 4

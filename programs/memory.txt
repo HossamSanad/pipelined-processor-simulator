@@ -1,0 +1,9 @@
+# Memory store and load. Expected: MEM[1024]=42 MEM[1029]=1024 MEM[1025]=1066
+MOVI R1 1024
+MOVI R2 42
+MOVM R2 R1 0     # MEM[1024] = 42
+MOVM R1 R1 5     # MEM[1029] = 1024
+MOVR R3 R1 0     # R3 = 42
+MOVR R4 R0 1029  # R4 = 1024
+ADD R5 R3 R4     # R5 = 1066, uses both loaded values right away
+MOVM R5 R4 1     # MEM[1025] = 1066

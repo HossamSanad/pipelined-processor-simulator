@@ -1,0 +1,9 @@
+# Sum 5 + 4 + 3 + 2 + 1 with a loop. Expected: R1=0 R2=15 MEM[1024]=15
+MOVI R1 5        # 0: counter
+MOVI R2 0        # 1: sum
+MOVI R3 -1       # 2: step
+JEQ R1 R0 3      # 3: if counter == 0 go to 3 + 1 + 3 = 7
+ADD R2 R2 R1     # 4: sum += counter
+ADD R1 R1 R3     # 5: counter -= 1
+JMP 3            # 6: back to the test
+MOVM R2 R0 1024  # 7: MEM[1024] = sum

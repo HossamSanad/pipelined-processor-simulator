@@ -1,0 +1,9 @@
+*.class
+bin/
+out/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store

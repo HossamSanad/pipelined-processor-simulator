@@ -1,0 +1,10 @@
+# Logical shifts. Expected: R2=16 R3=-2147483648 R4=1 R6=15 R7=-16 R8=4 R9=0
+MOVI R1 1
+LSL R2 R1 4
+LSL R3 R1 31
+LSR R4 R3 31     # logical: the sign bit is not copied
+MOVI R5 -8
+LSR R6 R5 28
+LSL R7 R5 1
+LSR R8 R2 2
+LSL R9 R1 32     # shifting by 32 or more clears the word
